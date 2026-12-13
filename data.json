@@ -26,9 +26,9 @@
    ],
    "rate_booked": 626,
    "rate_open": 582,
-   "new7": 33,
-   "bookings": 181,
-   "lead": 37,
+   "new7": 27,
+   "bookings": 177,
+   "lead": 38,
    "months": [
     [
      89,
@@ -2084,7 +2084,7 @@
     ]
    ],
    "rate_booked": 568,
-   "new7": 284
+   "new7": 278
   },
   "B": {
    "units": 16,
