@@ -3819,8 +3819,8 @@
     0,
     0
    ],
-   "rate_booked": null,
-   "rate_open": null,
+   "rate_booked": 476,
+   "rate_open": 480,
    "new7": 0,
    "bookings": 0,
    "lead": null,
@@ -5194,8 +5194,8 @@
     0,
     0
    ],
-   "rate_booked": null,
-   "rate_open": null,
+   "rate_booked": 331,
+   "rate_open": 347,
    "new7": 0,
    "bookings": 0,
    "lead": null,
@@ -5417,7 +5417,7 @@
      1178
     ]
    ],
-   "rate_booked": 580,
+   "rate_booked": 575,
    "new7": 7
   },
   "E": {
@@ -5465,7 +5465,7 @@
      954
     ]
    ],
-   "rate_booked": 557,
+   "rate_booked": 547,
    "new7": 0
   }
  }
