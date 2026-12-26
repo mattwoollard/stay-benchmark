@@ -1872,11 +1872,451 @@
    ]
   },
   {
-   "name": "Monapilla Escape",
-   "region": "B",
+   "name": "Tipsy Hill Cottage",
+   "region": "C",
    "focus": false,
    "units": 1,
-   "since": "2026-11-12",
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    14,
+    30
+   ],
+   "occ90": [
+    17,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 179,
+   "rate_open": 179,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     6,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Hut at Salters",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    30,
+    30
+   ],
+   "occ90": [
+    54,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 400,
+   "rate_open": 400,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Cliffs Tiny River House",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    11,
+    30
+   ],
+   "occ90": [
+    13,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 306,
+   "rate_open": 305,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     5,
+     6
+    ],
+    [
+     6,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Bill's Boathouse",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    23,
+    30
+   ],
+   "occ90": [
+    57,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 445,
+   "rate_open": 442,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     20,
+     31
+    ],
+    [
+     19,
+     28
+    ],
+    [
+     14,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     4,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Hex'd on Murray",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    27,
+    30
+   ],
+   "occ90": [
+    51,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 428,
+   "rate_open": 412,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     25,
+     31
+    ],
+    [
+     15,
+     28
+    ],
+    [
+     8,
+     31
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Floathouse",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    22,
+    30
+   ],
+   "occ90": [
+    42,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 390,
+   "rate_open": 383,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     22,
+     31
+    ],
+    [
+     9,
+     28
+    ],
+    [
+     5,
+     31
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     5,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Float Life",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    18,
+    30
+   ],
+   "occ90": [
+    20,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 523,
+   "rate_open": 522,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     5,
+     6
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Tobalong Couples Retreat",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    22,
+    30
+   ],
+   "occ90": [
+    22,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 400,
+   "rate_open": 400,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     16,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Cube, Wellington Marina",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
    "allin": true,
    "occ7": [
     7,
@@ -1887,18 +2327,513 @@
     30
    ],
    "occ90": [
-    30,
+    27,
     90
    ],
    "past30": [
-    30,
+    0,
+    0
+   ],
+   "rate_booked": 386,
+   "rate_open": 386,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     11,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Nook, Wellington Marina",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    8,
     30
    ],
-   "rate_booked": 670,
-   "rate_open": 684,
-   "new7": 7,
-   "bookings": 35,
-   "lead": 5,
+   "occ90": [
+    8,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 446,
+   "rate_open": 446,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Countryside River Cabin",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    12,
+    30
+   ],
+   "occ90": [
+    17,
+    67
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 170,
+   "rate_open": 170,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     5,
+     6
+    ],
+    [
+     9,
+     31
+    ],
+    [
+     2,
+     28
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Private Murray River Retreat",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    8,
+    30
+   ],
+   "occ90": [
+    11,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 515,
+   "rate_open": 514,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     5,
+     6
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Wigley Retreat",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    28,
+    30
+   ],
+   "occ90": [
+    55,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 267,
+   "rate_open": 266,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     23,
+     31
+    ],
+    [
+     12,
+     28
+    ],
+    [
+     18,
+     31
+    ],
+    [
+     8,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Historic Train Carriage, Figbrook Farm",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    8,
+    30
+   ],
+   "occ90": [
+    11,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 289,
+   "rate_open": 289,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Rustic Reflections",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    13,
+    30
+   ],
+   "occ90": [
+    18,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 280,
+   "rate_open": 280,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     7,
+     31
+    ],
+    [
+     2,
+     28
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Jetty Hut, Lake Bonney",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    26,
+    30
+   ],
+   "occ90": [
+    53,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 230,
+   "rate_open": 230,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     27,
+     31
+    ],
+    [
+     7,
+     28
+    ],
+    [
+     16,
+     31
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Lake Bonney Views",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    23,
+    30
+   ],
+   "occ90": [
+    64,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 171,
+   "rate_open": 173,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     24,
+     31
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     6,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The River Vista",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    21,
+    30
+   ],
+   "occ90": [
+    41,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 463,
+   "rate_open": 462,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
    "months": [
     [
      6,
@@ -1909,7 +2844,1822 @@
      31
     ],
     [
+     0,
+     28
+    ],
+    [
+     23,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Pike River Ibis",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    4,
+    7
+   ],
+   "occ30": [
+    12,
+    30
+   ],
+   "occ90": [
+    38,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 497,
+   "rate_open": 496,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     3,
+     6
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     23,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Rivershack, Paringa",
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    15,
+    30
+   ],
+   "occ90": [
+    17,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 195,
+   "rate_open": 195,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
      5,
+     31
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Vineyard Retreat",
+   "region": "D",
+   "focus": false,
+   "units": 6,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    34,
+    42
+   ],
+   "occ30": [
+    116,
+    180
+   ],
+   "occ90": [
+    194,
+    540
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 996,
+   "rate_open": 1010,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     29,
+     36
+    ],
+    [
+     90,
+     186
+    ],
+    [
+     45,
+     168
+    ],
+    [
+     37,
+     186
+    ],
+    [
+     29,
+     180
+    ],
+    [
+     28,
+     186
+    ]
+   ]
+  },
+  {
+   "name": "redhens",
+   "region": "D",
+   "focus": false,
+   "units": 3,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    21,
+    21
+   ],
+   "occ30": [
+    45,
+    90
+   ],
+   "occ90": [
+    51,
+    270
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 518,
+   "rate_open": 509,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     18,
+     18
+    ],
+    [
+     27,
+     93
+    ],
+    [
+     0,
+     84
+    ],
+    [
+     6,
+     87
+    ],
+    [
+     0,
+     15
+    ],
+    [
+     0,
+     93
+    ]
+   ]
+  },
+  {
+   "name": "Alluca Villa",
+   "region": "D",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    24,
+    30
+   ],
+   "occ90": [
+    31,
+    63
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 373,
+   "rate_open": 373,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     20,
+     31
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     5,
+     31
+    ],
+    [
+     11,
+     30
+    ],
+    [
+     4,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Clay, Slate and Stone Villas",
+   "region": "D",
+   "focus": false,
+   "units": 3,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    21,
+    21
+   ],
+   "occ30": [
+    67,
+    90
+   ],
+   "occ90": [
+    101,
+    270
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 910,
+   "rate_open": 894,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     18,
+     18
+    ],
+    [
+     51,
+     93
+    ],
+    [
+     21,
+     84
+    ],
+    [
+     11,
+     75
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Shadow Creek",
+   "region": "D",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    20,
+    30
+   ],
+   "occ90": [
+    37,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 656,
+   "rate_open": 656,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     5,
+     6
+    ],
+    [
+     15,
+     31
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     11,
+     31
+    ],
+    [
+     5,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Autra Resort McLaren Vale",
+   "region": "D",
+   "focus": false,
+   "units": 8,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    40,
+    56
+   ],
+   "occ30": [
+    75,
+    240
+   ],
+   "occ90": [
+    82,
+    518
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 536,
+   "rate_open": 550,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     32,
+     48
+    ],
+    [
+     46,
+     248
+    ],
+    [
+     4,
+     222
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Black Shed Retreat",
+   "region": "D",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    11,
+    30
+   ],
+   "occ90": [
+    22,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 386,
+   "rate_open": 386,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     4,
+     6
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Divine Domes",
+   "region": "D",
+   "focus": false,
+   "units": 4,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    21,
+    28
+   ],
+   "occ30": [
+    58,
+    120
+   ],
+   "occ90": [
+    88,
+    360
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 435,
+   "rate_open": 437,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     18,
+     24
+    ],
+    [
+     42,
+     124
+    ],
+    [
+     18,
+     112
+    ],
+    [
+     12,
+     124
+    ],
+    [
+     6,
+     120
+    ],
+    [
+     0,
+     124
+    ]
+   ]
+  },
+  {
+   "name": "Antenly Tiny House",
+   "region": "D",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    8,
+    30
+   ],
+   "occ90": [
+    9,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 397,
+   "rate_open": 397,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     5,
+     6
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Oxenberry Farm",
+   "region": "D",
+   "focus": false,
+   "units": 3,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    20,
+    21
+   ],
+   "occ30": [
+    66,
+    90
+   ],
+   "occ90": [
+    146,
+    270
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 335,
+   "rate_open": 344,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     17,
+     18
+    ],
+    [
+     56,
+     93
+    ],
+    [
+     34,
+     84
+    ],
+    [
+     47,
+     93
+    ],
+    [
+     41,
+     90
+    ],
+    [
+     9,
+     93
+    ]
+   ]
+  },
+  {
+   "name": "Monapilla Escape",
+   "region": "D",
+   "focus": false,
+   "units": 2,
+   "since": "2026-11-12",
+   "allin": true,
+   "occ7": [
+    14,
+    14
+   ],
+   "occ30": [
+    36,
+    60
+   ],
+   "occ90": [
+    72,
+    180
+   ],
+   "past30": [
+    30,
+    30
+   ],
+   "rate_booked": 665,
+   "rate_open": 681,
+   "new7": 7,
+   "bookings": 35,
+   "lead": 5,
+   "months": [
+    [
+     12,
+     12
+    ],
+    [
+     34,
+     62
+    ],
+    [
+     15,
+     56
+    ],
+    [
+     19,
+     62
+    ],
+    [
+     21,
+     60
+    ],
+    [
+     8,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "Wildhill",
+   "region": "D",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    16,
+    30
+   ],
+   "occ90": [
+    31,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 575,
+   "rate_open": 568,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     15,
+     31
+    ],
+    [
+     14,
+     30
+    ],
+    [
+     1,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Off Grid Vineyard Villas",
+   "region": "D",
+   "focus": false,
+   "units": 2,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    14,
+    14
+   ],
+   "occ30": [
+    41,
+    60
+   ],
+   "occ90": [
+    79,
+    180
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 624,
+   "rate_open": 619,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     12,
+     12
+    ],
+    [
+     34,
+     62
+    ],
+    [
+     16,
+     56
+    ],
+    [
+     19,
+     62
+    ],
+    [
+     5,
+     60
+    ],
+    [
+     9,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "CABN X McLaren Vale",
+   "region": "D",
+   "focus": false,
+   "units": 2,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    12,
+    14
+   ],
+   "occ30": [
+    30,
+    60
+   ],
+   "occ90": [
+    57,
+    180
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 720,
+   "rate_open": 695,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     10,
+     12
+    ],
+    [
+     22,
+     62
+    ],
+    [
+     10,
+     56
+    ],
+    [
+     15,
+     62
+    ],
+    [
+     7,
+     60
+    ],
+    [
+     6,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "Hugo House",
+   "region": "D",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    25,
+    30
+   ],
+   "occ90": [
+    50,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 376,
+   "rate_open": 376,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     22,
+     31
+    ],
+    [
+     11,
+     28
+    ],
+    [
+     17,
+     31
+    ],
+    [
+     17,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Kalimna Tiny",
+   "region": "D",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    10,
+    30
+   ],
+   "occ90": [
+    14,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": null,
+   "rate_open": null,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     1,
+     28
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Acorn Nook",
+   "region": "D",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    21,
+    30
+   ],
+   "occ90": [
+    21,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 319,
+   "rate_open": 319,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     15,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     9,
+     30
+    ],
+    [
+     4,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Razorback Road Retreat",
+   "region": "D",
+   "focus": false,
+   "units": 3,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    9,
+    21
+   ],
+   "occ30": [
+    32,
+    90
+   ],
+   "occ90": [
+    80,
+    270
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 524,
+   "rate_open": 524,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     8,
+     18
+    ],
+    [
+     31,
+     93
+    ],
+    [
+     28,
+     84
+    ],
+    [
+     13,
+     93
+    ],
+    [
+     0,
+     90
+    ],
+    [
+     0,
+     93
+    ]
+   ]
+  },
+  {
+   "name": "Orizzonte",
+   "region": "D",
+   "focus": false,
+   "units": 5,
+   "since": "2026-12-26",
+   "allin": false,
+   "occ7": [
+    30,
+    35
+   ],
+   "occ30": [
+    110,
+    150
+   ],
+   "occ90": [
+    129,
+    450
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 1100,
+   "rate_open": 1100,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     27,
+     30
+    ],
+    [
+     101,
+     155
+    ],
+    [
+     0,
+     140
+    ],
+    [
+     1,
+     155
+    ],
+    [
+     0,
+     150
+    ],
+    [
+     0,
+     155
+    ]
+   ]
+  },
+  {
+   "name": "Barossa Shiraz Estate",
+   "region": "E",
+   "focus": false,
+   "units": 2,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    13,
+    14
+   ],
+   "occ30": [
+    45,
+    60
+   ],
+   "occ90": [
+    122,
+    180
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 642,
+   "rate_open": 645,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     12,
+     12
+    ],
+    [
+     43,
+     62
+    ],
+    [
+     37,
+     56
+    ],
+    [
+     35,
+     62
+    ],
+    [
+     30,
+     60
+    ],
+    [
+     8,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "Barossa Pavilions",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    8,
+    30
+   ],
+   "occ90": [
+    9,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 646,
+   "rate_open": 646,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     1,
+     31
+    ],
+    [
+     1,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "1837 Barossa Vineyard Cottages",
+   "region": "E",
+   "focus": false,
+   "units": 3,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    21,
+    21
+   ],
+   "occ30": [
+    87,
+    90
+   ],
+   "occ90": [
+    103,
+    222
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 457,
+   "rate_open": 457,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     18,
+     18
+    ],
+    [
+     78,
+     84
+    ],
+    [
+     7,
+     45
+    ],
+    [
+     0,
+     93
+    ],
+    [
+     17,
+     75
+    ],
+    [
+     0,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "Autra Resort Barossa",
+   "region": "E",
+   "focus": false,
+   "units": 6,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    3,
+    42
+   ],
+   "occ30": [
+    5,
+    180
+   ],
+   "occ90": [
+    8,
+    540
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": null,
+   "rate_open": 379,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     186
+    ],
+    [
+     1,
+     168
+    ],
+    [
+     2,
+     186
+    ],
+    [
+     18,
+     180
+    ],
+    [
+     50,
+     186
+    ]
+   ]
+  },
+  {
+   "name": "The Kirche",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    1,
+    7
+   ],
+   "occ30": [
+    2,
+    30
+   ],
+   "occ90": [
+    19,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 895,
+   "rate_open": 895,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     1,
+     6
+    ],
+    [
+     8,
+     31
+    ],
+    [
+     4,
+     28
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     7,
+     30
+    ],
+    [
+     7,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Halletts Valley Hideaway",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    15,
+    30
+   ],
+   "occ90": [
+    38,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 312,
+   "rate_open": 312,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     9,
+     31
+    ],
+    [
+     7,
+     28
+    ],
+    [
+     21,
+     31
+    ],
+    [
+     10,
+     30
+    ],
+    [
+     12,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Rogasch Cottage",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    24,
+    30
+   ],
+   "occ90": [
+    66,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 670,
+   "rate_open": 670,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     23,
+     31
+    ],
+    [
+     17,
+     28
+    ],
+    [
+     23,
+     31
+    ],
+    [
+     20,
+     30
+    ],
+    [
+     13,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Para River Cottage",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    7,
+    30
+   ],
+   "occ90": [
+    10,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 470,
+   "rate_open": 470,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     5,
+     6
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     4,
+     30
+    ],
+    [
+     2,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Under the Vines",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    7,
+    30
+   ],
+   "occ90": [
+    7,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 400,
+   "rate_open": 400,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     4,
+     6
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     4,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Seabrook Vineyard Eco Retreat",
+   "region": "E",
+   "focus": false,
+   "units": 2,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    11,
+    14
+   ],
+   "occ30": [
+    16,
+    60
+   ],
+   "occ90": [
+    23,
+    180
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 420,
+   "rate_open": 420,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     10,
+     12
+    ],
+    [
+     6,
+     62
+    ],
+    [
+     4,
+     56
+    ],
+    [
+     3,
+     62
+    ],
+    [
+     6,
+     60
+    ],
+    [
+     4,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "Landhaus, The Gallery",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    11,
+    30
+   ],
+   "occ90": [
+    18,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 640,
+   "rate_open": 640,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     5,
+     31
+    ],
+    [
+     7,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     7,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Villas Barossa",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    4,
+    7
+   ],
+   "occ30": [
+    7,
+    30
+   ],
+   "occ90": [
+    25,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 644,
+   "rate_open": 632,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     4,
+     6
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     11,
      28
     ],
     [
@@ -1917,11 +4667,561 @@
      31
     ],
     [
+     6,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "CABN Barossa",
+   "region": "E",
+   "focus": false,
+   "units": 3,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    21,
+    21
+   ],
+   "occ30": [
+    34,
+    90
+   ],
+   "occ90": [
+    57,
+    270
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 402,
+   "rate_open": 445,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     18,
+     18
+    ],
+    [
+     19,
+     93
+    ],
+    [
+     8,
+     84
+    ],
+    [
+     13,
+     93
+    ],
+    [
+     4,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Seppeltsfield Vineyard Cottage",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    16,
+    30
+   ],
+   "occ90": [
+    41,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 743,
+   "rate_open": 743,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     11,
+     31
+    ],
+    [
+     15,
+     28
+    ],
+    [
+     9,
+     31
+    ],
+    [
+     18,
+     30
+    ],
+    [
+     9,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Cottage at Seppeltsfield",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    4,
+    7
+   ],
+   "occ30": [
+    8,
+    30
+   ],
+   "occ90": [
+    33,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 443,
+   "rate_open": 449,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     4,
+     6
+    ],
+    [
+     4,
+     31
+    ],
+    [
      12,
+     28
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     11,
+     30
+    ],
+    [
+     2,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Tomfoolery Winemaker's Cottage",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    2,
+    7
+   ],
+   "occ30": [
+    4,
+    30
+   ],
+   "occ90": [
+    12,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 631,
+   "rate_open": 631,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     4,
+     28
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Boongarrie Luxury Tent",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    30,
+    30
+   ],
+   "occ90": [
+    39,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 366,
+   "rate_open": 364,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     2,
+     28
+    ],
+    [
+     0,
+     25
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Auction Shed",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    4,
+    7
+   ],
+   "occ30": [
+    14,
+    30
+   ],
+   "occ90": [
+    29,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 500,
+   "rate_open": 500,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     3,
+     6
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     18,
      30
     ],
     [
      4,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "JHA Stone Cellar",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    15,
+    30
+   ],
+   "occ90": [
+    23,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 990,
+   "rate_open": 990,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     9,
+     31
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     11,
+     30
+    ],
+    [
+     10,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "Kaiser Ridge",
+   "region": "E",
+   "focus": false,
+   "units": 3,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    18,
+    21
+   ],
+   "occ30": [
+    41,
+    90
+   ],
+   "occ90": [
+    65,
+    270
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 393,
+   "rate_open": 420,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     17,
+     18
+    ],
+    [
+     28,
+     93
+    ],
+    [
+     11,
+     84
+    ],
+    [
+     9,
+     93
+    ],
+    [
+     23,
+     90
+    ],
+    [
+     4,
+     93
+    ]
+   ]
+  },
+  {
+   "name": "ARBY, Irvine Wines Tiny Home",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    4,
+    7
+   ],
+   "occ30": [
+    23,
+    30
+   ],
+   "occ90": [
+    28,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": 484,
+   "rate_open": 484,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     3,
+     6
+    ],
+    [
+     25,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Tiny Rosie",
+   "region": "E",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    4,
+    7
+   ],
+   "occ30": [
+    6,
+    30
+   ],
+   "occ90": [
+    10,
+    90
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "rate_booked": null,
+   "rate_open": null,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     4,
+     6
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     4,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     0,
      31
     ]
    ]
@@ -1977,52 +5277,196 @@
    "new7": 105
   },
   "B": {
-   "units": 16,
-   "count": 16,
+   "units": 15,
+   "count": 15,
    "occ7": [
-    76,
-    92
+    69,
+    85
    ],
    "occ30": [
-    184,
-    410
+    168,
+    380
    ],
    "occ90": [
-    306,
-    1328
+    276,
+    1238
    ],
    "past30": [
-    282,
-    468
+    252,
+    438
    ],
    "months": [
     [
-     65,
-     79
+     59,
+     73
     ],
     [
-     144,
-     439
+     129,
+     408
     ],
     [
-     47,
-     436
+     42,
+     408
     ],
     [
-     69,
-     461
+     60,
+     430
     ],
     [
-     58,
-     404
+     46,
+     374
     ],
     [
-     21,
-     463
+     17,
+     432
     ]
    ],
-   "rate_booked": 711,
-   "new7": 46
+   "rate_booked": 714,
+   "new7": 39
+  },
+  "C": {
+   "units": 20,
+   "count": 20,
+   "occ7": [
+    130,
+    140
+   ],
+   "occ30": [
+    357,
+    600
+   ],
+   "occ90": [
+    636,
+    1777
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "months": [
+    [
+     111,
+     120
+    ],
+    [
+     287,
+     620
+    ],
+    [
+     142,
+     560
+    ],
+    [
+     126,
+     591
+    ],
+    [
+     27,
+     571
+    ],
+    [
+     24,
+     620
+    ]
+   ],
+   "rate_booked": 349,
+   "new7": 0
+  },
+  "D": {
+   "units": 49,
+   "count": 19,
+   "occ7": [
+    287,
+    343
+   ],
+   "occ30": [
+    811,
+    1470
+   ],
+   "occ90": [
+    1294,
+    4181
+   ],
+   "past30": [
+    30,
+    30
+   ],
+   "months": [
+    [
+     245,
+     294
+    ],
+    [
+     636,
+     1519
+    ],
+    [
+     220,
+     1343
+    ],
+    [
+     231,
+     1247
+    ],
+    [
+     165,
+     1065
+    ],
+    [
+     72,
+     1178
+    ]
+   ],
+   "rate_booked": 580,
+   "new7": 7
+  },
+  "E": {
+   "units": 35,
+   "count": 22,
+   "occ7": [
+    167,
+    245
+   ],
+   "occ30": [
+    425,
+    1050
+   ],
+   "occ90": [
+    785,
+    3102
+   ],
+   "past30": [
+    0,
+    0
+   ],
+   "months": [
+    [
+     147,
+     210
+    ],
+    [
+     330,
+     1076
+    ],
+    [
+     165,
+     941
+    ],
+    [
+     169,
+     1079
+    ],
+    [
+     220,
+     945
+    ],
+    [
+     125,
+     954
+    ]
+   ],
+   "rate_booked": 557,
+   "new7": 0
   }
  }
 }
