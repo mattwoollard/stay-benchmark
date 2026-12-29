@@ -1,6 +1,2889 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "properties": [
+  {
+   "name": "Pavilions at Lenswood",
+   "links": [
+    [
+     "Pavilions at Lenswood",
+     "https://pavilionsatlenswood.com.au/"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 6,
+   "since": "2026-10-04",
+   "allin": false,
+   "occ7": [
+    40,
+    42
+   ],
+   "occ30": [
+    145,
+    180
+   ],
+   "occ90": [
+    214,
+    540
+   ],
+   "past30": [
+    126,
+    156
+   ],
+   "rate_booked": 629,
+   "rate_open": 590,
+   "new7": 24,
+   "bookings": 212,
+   "lead": 33,
+   "months": [
+    [
+     18,
+     18
+    ],
+    [
+     134,
+     186
+    ],
+    [
+     37,
+     168
+    ],
+    [
+     26,
+     186
+    ],
+    [
+     44,
+     180
+    ],
+    [
+     11,
+     186
+    ]
+   ]
+  },
+  {
+   "name": "Nature's Den",
+   "links": [
+    [
+     "Den #1",
+     "https://www.airbnb.com.au/rooms/1196025781988712305"
+    ],
+    [
+     "Den #2",
+     "https://www.airbnb.com.au/rooms/1232290721611670869"
+    ],
+    [
+     "Den #3",
+     "https://www.airbnb.com.au/rooms/1232453298035591255"
+    ],
+    [
+     "Den #4",
+     "https://www.airbnb.com.au/rooms/1232463228426006433"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 4,
+   "since": "2026-10-04",
+   "allin": true,
+   "occ7": [
+    23,
+    28
+   ],
+   "occ30": [
+    85,
+    120
+   ],
+   "occ90": [
+    143,
+    360
+   ],
+   "past30": [
+    97,
+    112
+   ],
+   "rate_booked": 289,
+   "rate_open": 287,
+   "new7": 26,
+   "bookings": 99,
+   "lead": 27,
+   "months": [
+    [
+     10,
+     12
+    ],
+    [
+     78,
+     124
+    ],
+    [
+     31,
+     112
+    ],
+    [
+     24,
+     124
+    ],
+    [
+     13,
+     120
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Casa Luna",
+   "links": [
+    [
+     "Casa Luna",
+     "https://www.airbnb.com.au/rooms/28645841"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-04",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    9,
+    30
+   ],
+   "occ90": [
+    11,
+    90
+   ],
+   "past30": [
+    13,
+    28
+   ],
+   "rate_booked": 723,
+   "rate_open": 802,
+   "new7": 12,
+   "bookings": 12,
+   "lead": 10,
+   "months": [
+    [
+     2,
+     3
+    ],
+    [
+     9,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Caladenia",
+   "links": [
+    [
+     "Caladenia",
+     "https://www.airbnb.com.au/rooms/1269205878944345088"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-04",
+   "allin": true,
+   "occ7": [
+    0,
+    0
+   ],
+   "occ30": [
+    0,
+    0
+   ],
+   "occ90": [
+    4,
+    28
+   ],
+   "past30": [
+    19,
+    19
+   ],
+   "rate_booked": 420,
+   "rate_open": 420,
+   "new7": 0,
+   "bookings": 26,
+   "lead": 0,
+   "months": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     9,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The House on Soul Hill",
+   "links": [
+    [
+     "The House on Soul Hill",
+     "https://www.airbnb.com.au/rooms/54234941"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-04",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    10,
+    30
+   ],
+   "occ90": [
+    15,
+    90
+   ],
+   "past30": [
+    29,
+    29
+   ],
+   "rate_booked": 469,
+   "rate_open": 467,
+   "new7": 0,
+   "bookings": 34,
+   "lead": 2,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     7,
+     31
+    ],
+    [
+     4,
+     28
+    ],
+    [
+     1,
+     31
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Adelaide Hills House",
+   "links": [
+    [
+     "Adelaide Hills House",
+     "https://www.airbnb.com.au/rooms/956998870668340007"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-04",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    6,
+    8
+   ],
+   "occ90": [
+    19,
+    46
+   ],
+   "past30": [
+    27,
+    29
+   ],
+   "rate_booked": 959,
+   "rate_open": 974,
+   "new7": 0,
+   "bookings": 42,
+   "lead": 2,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     7,
+     9
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     7,
+     31
+    ],
+    [
+     11,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Gladys",
+   "links": [
+    [
+     "The Gladys",
+     "https://www.airbnb.com.au/rooms/1145953780712888895"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    24,
+    30
+   ],
+   "occ90": [
+    34,
+    90
+   ],
+   "past30": [
+    24,
+    29
+   ],
+   "rate_booked": 556,
+   "rate_open": 569,
+   "new7": 5,
+   "bookings": 14,
+   "lead": 28,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     21,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Koolyangarra Cottage",
+   "links": [
+    [
+     "Koolyangarra Cottage",
+     "https://www.airbnb.com.au/rooms/856655380948897025"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    21,
+    30
+   ],
+   "occ90": [
+    33,
+    90
+   ],
+   "past30": [
+    29,
+    29
+   ],
+   "rate_booked": 374,
+   "rate_open": 375,
+   "new7": 2,
+   "bookings": 24,
+   "lead": 22,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     18,
+     31
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     9,
+     31
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Holly Cottage",
+   "links": [
+    [
+     "Holly Cottage",
+     "https://www.airbnb.com.au/rooms/548010334540702210"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    17,
+    30
+   ],
+   "occ90": [
+    24,
+    90
+   ],
+   "past30": [
+    20,
+    29
+   ],
+   "rate_booked": 342,
+   "rate_open": 389,
+   "new7": 2,
+   "bookings": 21,
+   "lead": 22,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     14,
+     31
+    ],
+    [
+     7,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Stone Gate Cottage",
+   "links": [
+    [
+     "Stone Gate Cottage",
+     "https://www.airbnb.com.au/rooms/50659296"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    17,
+    30
+   ],
+   "occ90": [
+    35,
+    90
+   ],
+   "past30": [
+    26,
+    29
+   ],
+   "rate_booked": 403,
+   "rate_open": 367,
+   "new7": 5,
+   "bookings": 18,
+   "lead": 31,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     15,
+     31
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     11,
+     31
+    ],
+    [
+     11,
+     30
+    ],
+    [
+     5,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Ode to the Orchard",
+   "links": [
+    [
+     "Ode to the Orchard",
+     "https://www.airbnb.com.au/rooms/24843177"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    19,
+    30
+   ],
+   "occ90": [
+    35,
+    90
+   ],
+   "past30": [
+    15,
+    29
+   ],
+   "rate_booked": 535,
+   "rate_open": 542,
+   "new7": 2,
+   "bookings": 17,
+   "lead": 42,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     16,
+     31
+    ],
+    [
+     5,
+     28
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     14,
+     30
+    ],
+    [
+     2,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Inverness Cottage",
+   "links": [
+    [
+     "Inverness Cottage",
+     "https://www.airbnb.com.au/rooms/697522149766531585"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    3,
+    4
+   ],
+   "occ30": [
+    3,
+    6
+   ],
+   "occ90": [
+    3,
+    61
+   ],
+   "past30": [
+    29,
+    29
+   ],
+   "rate_booked": 518,
+   "rate_open": 518,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     27
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Moemoea Cottage",
+   "links": [
+    [
+     "Moemoea Cottage",
+     "https://www.airbnb.com.au/rooms/1157044137967577700"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    10,
+    30
+   ],
+   "occ90": [
+    26,
+    90
+   ],
+   "past30": [
+    20,
+    29
+   ],
+   "rate_booked": 520,
+   "rate_open": 527,
+   "new7": 0,
+   "bookings": 7,
+   "lead": 33,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     7,
+     31
+    ],
+    [
+     10,
+     28
+    ],
+    [
+     6,
+     31
+    ],
+    [
+     8,
+     30
+    ],
+    [
+     1,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Botanique House",
+   "links": [
+    [
+     "Botanique House",
+     "https://www.airbnb.com.au/rooms/558125912088882061"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    0,
+    0
+   ],
+   "occ30": [
+    0,
+    1
+   ],
+   "occ90": [
+    0,
+    2
+   ],
+   "past30": [
+    17,
+    17
+   ],
+   "rate_booked": null,
+   "rate_open": null,
+   "new7": 0,
+   "bookings": 14,
+   "lead": 0,
+   "months": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     6
+    ],
+    [
+     0,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "Vihara Valley",
+   "links": [
+    [
+     "Vihara Valley",
+     "https://www.airbnb.com.au/rooms/1384670949709392626"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    0,
+    0
+   ],
+   "occ30": [
+    0,
+    5
+   ],
+   "occ90": [
+    0,
+    65
+   ],
+   "past30": [
+    0,
+    5
+   ],
+   "rate_booked": null,
+   "rate_open": 1290,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     9
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Heritage House & Garden Aldgate",
+   "links": [
+    [
+     "Heritage House & Garden",
+     "https://www.airbnb.com.au/rooms/1599054914735235088"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 1,
+   "since": "2026-10-19",
+   "allin": true,
+   "occ7": [
+    3,
+    7
+   ],
+   "occ30": [
+    14,
+    30
+   ],
+   "occ90": [
+    17,
+    90
+   ],
+   "past30": [
+    14,
+    29
+   ],
+   "rate_booked": 552,
+   "rate_open": 486,
+   "new7": 0,
+   "bookings": 14,
+   "lead": 43,
+   "months": [
+    [
+     1,
+     3
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     1,
+     28
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     4,
+     30
+    ],
+    [
+     1,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Esto Wines",
+   "links": [
+    [
+     "Esto Wines",
+     "https://estowines.com.au/"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 2,
+   "since": "2026-10-19",
+   "allin": false,
+   "occ7": [
+    11,
+    13
+   ],
+   "occ30": [
+    30,
+    39
+   ],
+   "occ90": [
+    100,
+    148
+   ],
+   "past30": [
+    58,
+    58
+   ],
+   "rate_booked": 371,
+   "rate_open": 367,
+   "new7": 12,
+   "bookings": 98,
+   "lead": 1,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     29,
+     41
+    ],
+    [
+     25,
+     48
+    ],
+    [
+     42,
+     59
+    ],
+    [
+     39,
+     60
+    ],
+    [
+     27,
+     57
+    ]
+   ]
+  },
+  {
+   "name": "CABN Hahndorf",
+   "links": [
+    [
+     "CABN Hahndorf",
+     "https://cabn.life/location/cabn-hahndorf/"
+    ]
+   ],
+   "region": "A",
+   "focus": false,
+   "units": 9,
+   "since": "2026-10-04",
+   "allin": false,
+   "occ7": [
+    56,
+    63
+   ],
+   "occ30": [
+    137,
+    270
+   ],
+   "occ90": [
+    233,
+    788
+   ],
+   "past30": [
+    249,
+    252
+   ],
+   "rate_booked": 485,
+   "rate_open": 413,
+   "new7": 34,
+   "bookings": 500,
+   "lead": 5,
+   "months": [
+    [
+     27,
+     27
+    ],
+    [
+     121,
+     279
+    ],
+    [
+     55,
+     252
+    ],
+    [
+     34,
+     254
+    ],
+    [
+     70,
+     248
+    ],
+    [
+     30,
+     279
+    ]
+   ]
+  },
+  {
+   "name": "Samphire Retreat",
+   "links": [
+    [
+     "1 Bedroom Cabin",
+     "https://www.airbnb.com.au/rooms/1790438028416477360"
+    ],
+    [
+     "2 Bedroom Cabin",
+     "https://www.airbnb.com.au/rooms/1796715307972391093"
+    ]
+   ],
+   "region": "B",
+   "focus": true,
+   "units": 2,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    12,
+    14
+   ],
+   "occ30": [
+    16,
+    60
+   ],
+   "occ90": [
+    28,
+    180
+   ],
+   "past30": [
+    25,
+    58
+   ],
+   "rate_booked": 909,
+   "rate_open": 864,
+   "new7": 7,
+   "bookings": 24,
+   "lead": 1,
+   "months": [
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     62
+    ],
+    [
+     4,
+     56
+    ],
+    [
+     8,
+     62
+    ],
+    [
+     2,
+     60
+    ],
+    [
+     0,
+     62
+    ]
+   ]
+  },
+  {
+   "name": "The Dune House",
+   "links": [
+    [
+     "The Dune House",
+     "https://www.airbnb.com.au/rooms/1374982764997256148"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    0,
+    0
+   ],
+   "occ30": [
+    0,
+    17
+   ],
+   "occ90": [
+    4,
+    77
+   ],
+   "past30": [
+    7,
+    19
+   ],
+   "rate_booked": 1864,
+   "rate_open": 1937,
+   "new7": 5,
+   "bookings": 8,
+   "lead": 27,
+   "months": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     21
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     5,
+     31
+    ],
+    [
+     7,
+     30
+    ],
+    [
+     2,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Nori Retreat",
+   "links": [
+    [
+     "Nori Retreat",
+     "https://www.airbnb.com.au/rooms/1799640503776206157"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    5,
+    30
+   ],
+   "occ90": [
+    5,
+    90
+   ],
+   "past30": [
+    4,
+    29
+   ],
+   "rate_booked": 890,
+   "rate_open": 486,
+   "new7": 0,
+   "bookings": 3,
+   "lead": 22,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Autra Resort Middleton",
+   "links": [
+    [
+     "Herring Haven",
+     "https://www.airbnb.com.au/rooms/1690379997790765403"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    14,
+    30
+   ],
+   "occ90": [
+    14,
+    90
+   ],
+   "past30": [
+    17,
+    29
+   ],
+   "rate_booked": 444,
+   "rate_open": 426,
+   "new7": 6,
+   "bookings": 18,
+   "lead": 6,
+   "months": [
+    [
+     2,
+     3
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "Merilli 1885",
+   "links": [
+    [
+     "Merilli 1885",
+     "https://www.airbnb.com.au/rooms/1290123335450881199"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    12,
+    30
+   ],
+   "occ90": [
+    27,
+    90
+   ],
+   "past30": [
+    3,
+    29
+   ],
+   "rate_booked": 900,
+   "rate_open": 900,
+   "new7": 3,
+   "bookings": 6,
+   "lead": 72,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     11,
+     31
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Sanctuary",
+   "links": [
+    [
+     "The Sanctuary",
+     "https://www.airbnb.com.au/rooms/1719880802770577009"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    5,
+    30
+   ],
+   "occ90": [
+    12,
+    90
+   ],
+   "past30": [
+    18,
+    29
+   ],
+   "rate_booked": 1044,
+   "rate_open": 762,
+   "new7": 0,
+   "bookings": 14,
+   "lead": 18,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     2,
+     28
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Bridge View Goolwa",
+   "links": [
+    [
+     "Bridge View",
+     "https://www.airbnb.com.au/rooms/1227047314520315920"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    0,
+    0
+   ],
+   "occ30": [
+    10,
+    10
+   ],
+   "occ90": [
+    24,
+    70
+   ],
+   "past30": [
+    28,
+    28
+   ],
+   "rate_booked": 670,
+   "rate_open": 576,
+   "new7": 9,
+   "bookings": 33,
+   "lead": 2,
+   "months": [
+    [
+     0,
+     0
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     2,
+     28
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     12,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Romantic Cottage by the Sea",
+   "links": [
+    [
+     "Romantic Cottage by the Sea",
+     "https://www.airbnb.com.au/rooms/1444123251363822283"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    15,
+    30
+   ],
+   "occ90": [
+    18,
+    90
+   ],
+   "past30": [
+    19,
+    29
+   ],
+   "rate_booked": 619,
+   "rate_open": 393,
+   "new7": 10,
+   "bookings": 16,
+   "lead": 16,
+   "months": [
+    [
+     2,
+     3
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "FloatHOME Goolwa",
+   "links": [
+    [
+     "FloatHOME",
+     "https://www.airbnb.com.au/rooms/4093178"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    9,
+    30
+   ],
+   "occ90": [
+    12,
+    90
+   ],
+   "past30": [
+    8,
+    29
+   ],
+   "rate_booked": 377,
+   "rate_open": 345,
+   "new7": 3,
+   "bookings": 18,
+   "lead": 12,
+   "months": [
+    [
+     2,
+     3
+    ],
+    [
+     7,
+     31
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Piccolina Floating",
+   "links": [
+    [
+     "Piccolina",
+     "https://www.airbnb.com.au/rooms/1385762876936503228"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    25,
+    30
+   ],
+   "occ90": [
+    34,
+    90
+   ],
+   "past30": [
+    20,
+    29
+   ],
+   "rate_booked": 300,
+   "rate_open": 295,
+   "new7": 3,
+   "bookings": 23,
+   "lead": 22,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     23,
+     31
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "PS Federal Retreat",
+   "links": [
+    [
+     "PS Federal",
+     "https://www.airbnb.com.au/rooms/1501115283356541310"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    2,
+    2
+   ],
+   "occ30": [
+    9,
+    16
+   ],
+   "occ90": [
+    21,
+    42
+   ],
+   "past30": [
+    22,
+    23
+   ],
+   "rate_booked": 237,
+   "rate_open": 236,
+   "new7": 7,
+   "bookings": 26,
+   "lead": 22,
+   "months": [
+    [
+     0,
+     0
+    ],
+    [
+     11,
+     20
+    ],
+    [
+     10,
+     19
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     8,
+     30
+    ],
+    [
+     2,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Serenity Tiny Home",
+   "links": [
+    [
+     "Serenity",
+     "https://www.airbnb.com.au/rooms/1781035967901975521"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    25,
+    30
+   ],
+   "occ90": [
+    40,
+    86
+   ],
+   "past30": [
+    25,
+    29
+   ],
+   "rate_booked": 420,
+   "rate_open": 389,
+   "new7": 5,
+   "bookings": 23,
+   "lead": 37,
+   "months": [
+    [
+     2,
+     3
+    ],
+    [
+     27,
+     31
+    ],
+    [
+     7,
+     28
+    ],
+    [
+     4,
+     24
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     2,
+     29
+    ]
+   ]
+  },
+  {
+   "name": "Away At Ancell",
+   "links": [
+    [
+     "Away At Ancell",
+     "https://www.airbnb.com.au/rooms/1278741062385806375"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    22,
+    30
+   ],
+   "occ90": [
+    39,
+    90
+   ],
+   "past30": [
+    23,
+    29
+   ],
+   "rate_booked": 311,
+   "rate_open": 303,
+   "new7": 15,
+   "bookings": 40,
+   "lead": 35,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     21,
+     31
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     7,
+     31
+    ],
+    [
+     6,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Fleetwood Shack",
+   "links": [
+    [
+     "Fleetwood Shack",
+     "https://www.airbnb.com.au/rooms/949106225802320772"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-06",
+   "allin": true,
+   "occ7": [
+    3,
+    5
+   ],
+   "occ30": [
+    11,
+    16
+   ],
+   "occ90": [
+    18,
+    76
+   ],
+   "past30": [
+    20,
+    29
+   ],
+   "rate_booked": 500,
+   "rate_open": 464,
+   "new7": 7,
+   "bookings": 11,
+   "lead": 22,
+   "months": [
+    [
+     2,
+     3
+    ],
+    [
+     12,
+     17
+    ],
+    [
+     4,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Old Coach Road Estate",
+   "links": [
+    [
+     "Old Coach Road Estate",
+     "https://www.airbnb.com.au/rooms/40880638"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-09",
+   "allin": true,
+   "occ7": [
+    3,
+    7
+   ],
+   "occ30": [
+    4,
+    30
+   ],
+   "occ90": [
+    25,
+    90
+   ],
+   "past30": [
+    29,
+    29
+   ],
+   "rate_booked": 1129,
+   "rate_open": 1197,
+   "new7": 1,
+   "bookings": 40,
+   "lead": 1,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     31
+    ],
+    [
+     6,
+     28
+    ],
+    [
+     15,
+     31
+    ],
+    [
+     10,
+     30
+    ],
+    [
+     2,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Birks Harbour Boathouse",
+   "links": [
+    [
+     "Boathouse Retreat",
+     "https://www.airbnb.com.au/rooms/3272428"
+    ]
+   ],
+   "region": "B",
+   "focus": false,
+   "units": 1,
+   "since": "2026-11-09",
+   "allin": true,
+   "occ7": [
+    0,
+    7
+   ],
+   "occ30": [
+    0,
+    30
+   ],
+   "occ90": [
+    0,
+    90
+   ],
+   "past30": [
+    1,
+    29
+   ],
+   "rate_booked": null,
+   "rate_open": 385,
+   "new7": 0,
+   "bookings": 1,
+   "lead": 0,
+   "months": [
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Tipsy Hill Cottage",
+   "links": [
+    [
+     "Tipsy Hill Cottage",
+     "https://www.airbnb.com.au/rooms/1421721041640524169"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    16,
+    30
+   ],
+   "occ90": [
+    24,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 179,
+   "rate_open": 179,
+   "new7": 8,
+   "bookings": 2,
+   "lead": 71,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     9,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Hut at Salters",
+   "links": [
+    [
+     "The Hut",
+     "https://www.airbnb.com.au/rooms/1824468010691955640"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    30,
+    30
+   ],
+   "occ90": [
+    54,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 400,
+   "rate_open": 400,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     8,
+     28
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Cliffs Tiny River House",
+   "links": [
+    [
+     "The Cliffs (2 bed)",
+     "https://www.airbnb.com.au/rooms/1018603737084929648"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    4,
+    7
+   ],
+   "occ30": [
+    10,
+    30
+   ],
+   "occ90": [
+    12,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 308,
+   "rate_open": 305,
+   "new7": 2,
+   "bookings": 1,
+   "lead": 17,
+   "months": [
+    [
+     2,
+     3
+    ],
+    [
+     8,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     3,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Bill's Boathouse",
+   "links": [
+    [
+     "Bill's Boathouse",
+     "https://www.airbnb.com.au/rooms/52781001"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    21,
+    30
+   ],
+   "occ90": [
+    54,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 452,
+   "rate_open": 435,
+   "new7": 2,
+   "bookings": 1,
+   "lead": 102,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     20,
+     31
+    ],
+    [
+     17,
+     28
+    ],
+    [
+     14,
+     31
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     4,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Hex'd on Murray",
+   "links": [
+    [
+     "Hex'd",
+     "https://www.airbnb.com.au/rooms/883643308281053539"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    27,
+    30
+   ],
+   "occ90": [
+    52,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 418,
+   "rate_open": 407,
+   "new7": 5,
+   "bookings": 3,
+   "lead": 55,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     27,
+     31
+    ],
+    [
+     14,
+     28
+    ],
+    [
+     8,
+     31
+    ],
+    [
+     4,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Floathouse",
+   "links": [
+    [
+     "The Floathouse",
+     "https://www.airbnb.com.au/rooms/730737661759993281"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    21,
+    30
+   ],
+   "occ90": [
+    43,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 374,
+   "rate_open": 370,
+   "new7": 4,
+   "bookings": 2,
+   "lead": 52,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     22,
+     31
+    ],
+    [
+     13,
+     28
+    ],
+    [
+     5,
+     31
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     5,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Float Life",
+   "links": [
+    [
+     "The Float Life",
+     "https://www.airbnb.com.au/rooms/1326454127043628840"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    16,
+    30
+   ],
+   "occ90": [
+    18,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 525,
+   "rate_open": 523,
+   "new7": 1,
+   "bookings": 1,
+   "lead": 0,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     13,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     2,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     3,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Tobalong Couples Retreat",
+   "links": [
+    [
+     "Tobalong",
+     "https://www.airbnb.com.au/rooms/581263912037302390"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    19,
+    30
+   ],
+   "occ90": [
+    19,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 400,
+   "rate_open": 400,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     16,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Cube, Wellington Marina",
+   "links": [
+    [
+     "The Cube",
+     "https://www.airbnb.com.au/rooms/51947307"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    6,
+    7
+   ],
+   "occ30": [
+    13,
+    30
+   ],
+   "occ90": [
+    24,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 389,
+   "rate_open": 386,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     11,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "The Nook, Wellington Marina",
+   "links": [
+    [
+     "The Nook",
+     "https://www.airbnb.com.au/rooms/1059604278994525954"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    7,
+    30
+   ],
+   "occ90": [
+    7,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 447,
+   "rate_open": 457,
+   "new7": 2,
+   "bookings": 1,
+   "lead": 2,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     0,
+     28
+    ],
+    [
+     0,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Countryside River Cabin",
+   "links": [
+    [
+     "Countryside River Cabin",
+     "https://www.airbnb.com.au/rooms/1325048820233223435"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    5,
+    7
+   ],
+   "occ30": [
+    9,
+    30
+   ],
+   "occ90": [
+    14,
+    64
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 171,
+   "rate_open": 171,
+   "new7": 1,
+   "bookings": 1,
+   "lead": 0,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     8,
+     31
+    ],
+    [
+     2,
+     28
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Private Murray River Retreat",
+   "links": [
+    [
+     "Overland Corner (2 bed)",
+     "https://www.airbnb.com.au/rooms/895981870553903173"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    4,
+    7
+   ],
+   "occ30": [
+    6,
+    30
+   ],
+   "occ90": [
+    12,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 521,
+   "rate_open": 521,
+   "new7": 3,
+   "bookings": 2,
+   "lead": 290,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     4,
+     31
+    ],
+    [
+     0,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "Wigley Retreat",
+   "links": [
+    [
+     "Wigley Retreat",
+     "https://www.airbnb.com.au/rooms/22817615"
+    ]
+   ],
+   "region": "C",
+   "focus": false,
+   "units": 1,
+   "since": "2026-12-26",
+   "allin": true,
+   "occ7": [
+    7,
+    7
+   ],
+   "occ30": [
+    26,
+    30
+   ],
+   "occ90": [
+    52,
+    90
+   ],
+   "past30": [
+    2,
+    2
+   ],
+   "rate_booked": 266,
+   "rate_open": 265,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     3,
+     3
+    ],
+    [
+     23,
+     31
+    ],
+    [
+     9,
+     28
+    ],
+    [
+     18,
+     31
+    ],
+    [
+     8,
+     30
+    ],
+    [
+     0,
+     31
+    ]
+   ]
+  },
   {
    "name": "Historic Train Carriage, Figbrook Farm",
    "links": [
@@ -15,30 +2898,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    6,
+    5,
     7
    ],
    "occ30": [
-    6,
+    5,
     30
    ],
    "occ90": [
-    9,
+    8,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 289,
-   "rate_open": 289,
+   "rate_booked": 288,
+   "rate_open": 288,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      2,
@@ -80,29 +2963,29 @@
     7
    ],
    "occ30": [
-    11,
+    12,
     30
    ],
    "occ90": [
-    16,
+    18,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 286,
+   "rate_booked": 288,
    "rate_open": 282,
-   "new7": 0,
-   "bookings": 0,
-   "lead": null,
+   "new7": 3,
+   "bookings": 2,
+   "lead": 81,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
-     7,
+     9,
      31
     ],
     [
@@ -110,7 +2993,7 @@
      28
     ],
     [
-     3,
+     4,
      31
     ],
     [
@@ -149,8 +3032,8 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 230,
    "rate_open": 230,
@@ -159,8 +3042,8 @@
    "lead": 9,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      29,
@@ -202,29 +3085,29 @@
     7
    ],
    "occ30": [
-    23,
+    30,
     30
    ],
    "occ90": [
-    68,
+    74,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 182,
-   "rate_open": 181,
-   "new7": 8,
-   "bookings": 1,
+   "rate_open": 187,
+   "new7": 15,
+   "bookings": 2,
    "lead": 79,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
-     24,
+     31,
      31
     ],
     [
@@ -263,7 +3146,7 @@
     7
    ],
    "occ30": [
-    19,
+    18,
     30
    ],
    "occ90": [
@@ -271,18 +3154,18 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 464,
+   "rate_booked": 465,
    "rate_open": 462,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      15,
@@ -320,30 +3203,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    4,
+    3,
     7
    ],
    "occ30": [
-    11,
+    10,
     30
    ],
    "occ90": [
-    37,
+    36,
     90
    ],
    "past30": [
-    1,
-    2
+    2,
+    3
    ],
-   "rate_booked": 501,
+   "rate_booked": 502,
    "rate_open": 501,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     2,
-     4
+     1,
+     3
     ],
     [
      12,
@@ -385,7 +3268,7 @@
     7
    ],
    "occ30": [
-    14,
+    13,
     30
    ],
    "occ90": [
@@ -393,18 +3276,18 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 194,
-   "rate_open": 193,
+   "rate_booked": 191,
+   "rate_open": 191,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      10,
@@ -462,30 +3345,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    37,
+    36,
     42
    ],
    "occ30": [
-    117,
+    111,
     180
    ],
    "occ90": [
-    201,
+    199,
     540
    ],
    "past30": [
-    8,
-    12
+    14,
+    18
    ],
-   "rate_booked": 979,
-   "rate_open": 999,
+   "rate_booked": 980,
+   "rate_open": 996,
    "new7": 17,
    "bookings": 9,
    "lead": 25,
    "months": [
     [
-     21,
-     24
+     15,
+     18
     ],
     [
      96,
@@ -531,30 +3414,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    19,
+    18,
     21
    ],
    "occ30": [
-    39,
+    36,
     90
    ],
    "occ90": [
-    45,
+    42,
     270
    ],
    "past30": [
-    6,
-    6
+    9,
+    9
    ],
-   "rate_booked": 527,
-   "rate_open": 513,
+   "rate_booked": 526,
+   "rate_open": 505,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     12,
-     12
+     9,
+     9
     ],
     [
      27,
@@ -596,26 +3479,26 @@
     7
    ],
    "occ30": [
-    22,
+    21,
     30
    ],
    "occ90": [
-    29,
+    28,
     63
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 377,
-   "rate_open": 374,
+   "rate_booked": 378,
+   "rate_open": 375,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      20,
@@ -665,38 +3548,38 @@
     21
    ],
    "occ30": [
-    63,
+    62,
     90
    ],
    "occ90": [
-    100,
+    103,
     270
    ],
    "past30": [
-    6,
-    6
+    9,
+    9
    ],
-   "rate_booked": 925,
-   "rate_open": 920,
-   "new7": 5,
-   "bookings": 3,
+   "rate_booked": 931,
+   "rate_open": 927,
+   "new7": 9,
+   "bookings": 5,
    "lead": 27,
    "months": [
     [
-     12,
-     12
+     9,
+     9
     ],
     [
-     53,
+     55,
      93
     ],
     [
-     23,
+     25,
      84
     ],
     [
-     12,
-     81
+     14,
+     84
     ],
     [
      0,
@@ -726,16 +3609,16 @@
     7
    ],
    "occ30": [
-    19,
+    18,
     30
    ],
    "occ90": [
-    38,
+    37,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 656,
    "rate_open": 656,
@@ -744,8 +3627,8 @@
    "lead": 1,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      15,
@@ -811,33 +3694,33 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    40,
+    37,
     56
    ],
    "occ30": [
-    72,
+    71,
     240
    ],
    "occ90": [
-    77,
-    502
+    76,
+    494
    ],
    "past30": [
-    11,
-    16
+    18,
+    24
    ],
-   "rate_booked": 507,
-   "rate_open": 519,
-   "new7": 9,
-   "bookings": 6,
+   "rate_booked": 508,
+   "rate_open": 516,
+   "new7": 15,
+   "bookings": 10,
    "lead": 14,
    "months": [
     [
-     25,
-     32
+     18,
+     24
     ],
     [
-     48,
+     54,
      248
     ],
     [
@@ -872,30 +3755,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    5,
+    6,
     7
    ],
    "occ30": [
-    9,
+    10,
     30
    ],
    "occ90": [
-    20,
+    23,
     90
    ],
    "past30": [
     2,
-    2
+    3
    ],
-   "rate_booked": 380,
-   "rate_open": 376,
-   "new7": 0,
-   "bookings": 0,
-   "lead": null,
+   "rate_booked": 388,
+   "rate_open": 381,
+   "new7": 3,
+   "bookings": 1,
+   "lead": 66,
    "months": [
     [
      2,
-     4
+     3
     ],
     [
      12,
@@ -906,7 +3789,7 @@
      28
     ],
     [
-     0,
+     3,
      31
     ],
     [
@@ -949,26 +3832,26 @@
     28
    ],
    "occ30": [
-    52,
+    49,
     120
    ],
    "occ90": [
-    83,
+    81,
     360
    ],
    "past30": [
-    8,
-    8
+    11,
+    12
    ],
-   "rate_booked": 440,
-   "rate_open": 437,
+   "rate_booked": 441,
+   "rate_open": 439,
    "new7": 2,
    "bookings": 1,
    "lead": 3,
    "months": [
     [
-     11,
-     16
+     8,
+     12
     ],
     [
      43,
@@ -1006,7 +3889,7 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    5,
+    4,
     7
    ],
    "occ30": [
@@ -1018,21 +3901,21 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 414,
-   "rate_open": 411,
-   "new7": 0,
-   "bookings": 0,
-   "lead": null,
+   "rate_booked": 411,
+   "rate_open": 409,
+   "new7": 1,
+   "bookings": 1,
+   "lead": 9,
    "months": [
     [
-     3,
-     4
+     2,
+     3
     ],
     [
-     4,
+     5,
      31
     ],
     [
@@ -1075,30 +3958,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    18,
+    17,
     21
    ],
    "occ30": [
-    64,
+    62,
     90
    ],
    "occ90": [
-    146,
+    145,
     270
    ],
    "past30": [
-    6,
-    6
+    9,
+    9
    ],
-   "rate_booked": 327,
-   "rate_open": 336,
-   "new7": 2,
-   "bookings": 1,
-   "lead": 288,
+   "rate_booked": 329,
+   "rate_open": 340,
+   "new7": 4,
+   "bookings": 2,
+   "lead": 311,
    "months": [
     [
-     11,
-     12
+     8,
+     9
     ],
     [
      56,
@@ -1144,26 +4027,26 @@
     14
    ],
    "occ30": [
-    36,
+    35,
     60
    ],
    "occ90": [
-    67,
+    66,
     180
    ],
    "past30": [
-    32,
-    32
+    33,
+    33
    ],
-   "rate_booked": 674,
-   "rate_open": 680,
-   "new7": 9,
+   "rate_booked": 675,
+   "rate_open": 681,
+   "new7": 6,
    "bookings": 36,
    "lead": 5,
    "months": [
     [
-     8,
-     8
+     6,
+     6
     ],
     [
      34,
@@ -1205,7 +4088,7 @@
     7
    ],
    "occ30": [
-    14,
+    13,
     30
    ],
    "occ90": [
@@ -1213,18 +4096,18 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 601,
-   "rate_open": 589,
+   "rate_booked": 591,
+   "rate_open": 581,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      10,
@@ -1270,29 +4153,29 @@
     14
    ],
    "occ30": [
-    37,
+    33,
     60
    ],
    "occ90": [
-    74,
+    69,
     180
    ],
    "past30": [
-    4,
-    4
+    6,
+    6
    ],
-   "rate_booked": 595,
-   "rate_open": 572,
-   "new7": 0,
-   "bookings": 0,
-   "lead": null,
+   "rate_booked": 598,
+   "rate_open": 585,
+   "new7": 2,
+   "bookings": 1,
+   "lead": 18,
    "months": [
     [
-     8,
-     8
+     6,
+     6
     ],
     [
-     34,
+     31,
      62
     ],
     [
@@ -1308,7 +4191,7 @@
      60
     ],
     [
-     9,
+     7,
      62
     ]
    ]
@@ -1331,30 +4214,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    12,
+    11,
     14
    ],
    "occ30": [
-    28,
+    26,
     60
    ],
    "occ90": [
-    55,
+    53,
     180
    ],
    "past30": [
-    4,
-    4
+    6,
+    6
    ],
-   "rate_booked": 685,
-   "rate_open": 665,
+   "rate_booked": 674,
+   "rate_open": 657,
    "new7": 2,
    "bookings": 1,
    "lead": 0,
    "months": [
     [
-     8,
-     8
+     6,
+     6
     ],
     [
      22,
@@ -1396,7 +4279,7 @@
     7
    ],
    "occ30": [
-    23,
+    22,
     30
    ],
    "occ90": [
@@ -1404,18 +4287,18 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 363,
-   "rate_open": 363,
+   "rate_booked": 361,
+   "rate_open": 361,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      22,
@@ -1457,26 +4340,26 @@
     7
    ],
    "occ30": [
-    8,
+    7,
     30
    ],
    "occ90": [
-    12,
+    11,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 447,
-   "rate_open": 454,
+   "rate_booked": 445,
+   "rate_open": 451,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      4,
@@ -1518,29 +4401,29 @@
     7
    ],
    "occ30": [
-    19,
+    16,
     30
    ],
    "occ90": [
-    19,
+    18,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 320,
-   "rate_open": 320,
-   "new7": 0,
-   "bookings": 0,
-   "lead": null,
+   "rate_booked": 322,
+   "rate_open": 321,
+   "new7": 2,
+   "bookings": 1,
+   "lead": 87,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
-     15,
+     13,
      31
     ],
     [
@@ -1548,7 +4431,7 @@
      28
     ],
     [
-     0,
+     2,
      31
     ],
     [
@@ -1591,22 +4474,22 @@
     90
    ],
    "occ90": [
-    80,
+    79,
     270
    ],
    "past30": [
-    6,
-    6
+    9,
+    9
    ],
    "rate_booked": 524,
    "rate_open": 524,
-   "new7": 6,
-   "bookings": 3,
+   "new7": 8,
+   "bookings": 5,
    "lead": 0,
    "months": [
     [
-     8,
-     12
+     7,
+     9
     ],
     [
      31,
@@ -1631,6 +4514,67 @@
    ]
   },
   {
+   "name": "Orizzonte",
+   "links": [
+    [
+     "Orizzonte",
+     "https://orizzonte.com.au/"
+    ]
+   ],
+   "region": "D",
+   "focus": false,
+   "units": 5,
+   "since": "2026-12-26",
+   "allin": false,
+   "occ7": [
+    26,
+    35
+   ],
+   "occ30": [
+    106,
+    150
+   ],
+   "occ90": [
+    116,
+    450
+   ],
+   "past30": [
+    8,
+    10
+   ],
+   "rate_booked": 1100,
+   "rate_open": 1100,
+   "new7": 0,
+   "bookings": 0,
+   "lead": null,
+   "months": [
+    [
+     14,
+     15
+    ],
+    [
+     101,
+     155
+    ],
+    [
+     0,
+     140
+    ],
+    [
+     1,
+     155
+    ],
+    [
+     0,
+     150
+    ],
+    [
+     0,
+     155
+    ]
+   ]
+  },
+  {
    "name": "Barossa Shiraz Estate",
    "links": [
     [
@@ -1648,7 +4592,7 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    12,
+    11,
     14
    ],
    "occ30": [
@@ -1660,18 +4604,18 @@
     180
    ],
    "past30": [
-    4,
-    4
+    6,
+    6
    ],
-   "rate_booked": 610,
-   "rate_open": 612,
-   "new7": 3,
-   "bookings": 2,
+   "rate_booked": 620,
+   "rate_open": 621,
+   "new7": 5,
+   "bookings": 3,
    "lead": 93,
    "months": [
     [
-     8,
-     8
+     6,
+     6
     ],
     [
      43,
@@ -1709,20 +4653,20 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    5,
+    4,
     7
    ],
    "occ30": [
-    8,
+    7,
     30
    ],
    "occ90": [
-    9,
+    8,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 646,
    "rate_open": 646,
@@ -1731,8 +4675,8 @@
    "lead": 1,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      4,
@@ -1782,16 +4726,16 @@
     21
    ],
    "occ30": [
-    87,
+    85,
     90
    ],
    "occ90": [
-    100,
+    98,
     222
    ],
    "past30": [
-    6,
-    6
+    9,
+    9
    ],
    "rate_booked": 457,
    "rate_open": 457,
@@ -1800,8 +4744,8 @@
    "lead": 88,
    "months": [
     [
-     12,
-     12
+     9,
+     9
     ],
     [
      78,
@@ -1859,30 +4803,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    14,
+    12,
     42
    ],
    "occ30": [
-    14,
+    12,
     180
    ],
    "occ90": [
-    17,
+    15,
     540
    ],
    "past30": [
-    1,
-    12
+    3,
+    18
    ],
-   "rate_booked": 443,
-   "rate_open": 429,
+   "rate_booked": 454,
+   "rate_open": 433,
    "new7": 11,
    "bookings": 4,
    "lead": 3,
    "months": [
     [
-     10,
-     24
+     8,
+     18
     ],
     [
      4,
@@ -1924,26 +4868,26 @@
     7
    ],
    "occ30": [
-    4,
+    5,
     30
    ],
    "occ90": [
-    21,
+    22,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 895,
    "rate_open": 895,
-   "new7": 2,
-   "bookings": 2,
+   "new7": 3,
+   "bookings": 3,
    "lead": 0,
    "months": [
     [
      1,
-     4
+     3
     ],
     [
      8,
@@ -1985,7 +4929,7 @@
     7
    ],
    "occ30": [
-    13,
+    12,
     30
    ],
    "occ90": [
@@ -1993,18 +4937,18 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 340,
-   "rate_open": 335,
-   "new7": 0,
-   "bookings": 0,
-   "lead": null,
+   "rate_booked": 355,
+   "rate_open": 351,
+   "new7": 2,
+   "bookings": 1,
+   "lead": 123,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      9,
@@ -2023,7 +4967,7 @@
      30
     ],
     [
-     12,
+     14,
      31
     ]
    ]
@@ -2046,26 +4990,26 @@
     7
    ],
    "occ30": [
-    24,
+    23,
     30
    ],
    "occ90": [
-    64,
+    63,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 681,
+   "rate_booked": 682,
    "rate_open": 674,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      23,
@@ -2103,30 +5047,30 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    5,
+    4,
     7
    ],
    "occ30": [
-    5,
+    4,
     30
    ],
    "occ90": [
-    8,
+    7,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 472,
-   "rate_open": 473,
+   "rate_open": 472,
    "new7": 0,
    "bookings": 0,
    "lead": null,
    "months": [
     [
-     3,
-     4
+     2,
+     3
     ],
     [
      2,
@@ -2168,26 +5112,26 @@
     7
    ],
    "occ30": [
-    7,
+    6,
     30
    ],
    "occ90": [
-    7,
+    6,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 376,
-   "rate_open": 372,
+   "rate_booked": 382,
+   "rate_open": 379,
    "new7": 2,
    "bookings": 2,
    "lead": 8,
    "months": [
     [
-     3,
-     4
+     2,
+     3
     ],
     [
      4,
@@ -2229,33 +5173,33 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    7,
+    8,
     14
    ],
    "occ30": [
-    12,
+    13,
     60
    ],
    "occ90": [
-    19,
+    20,
     180
    ],
    "past30": [
-    4,
-    4
+    6,
+    6
    ],
    "rate_booked": 419,
    "rate_open": 419,
-   "new7": 0,
-   "bookings": 0,
-   "lead": null,
+   "new7": 3,
+   "bookings": 1,
+   "lead": 2,
    "months": [
     [
-     6,
-     8
+     5,
+     6
     ],
     [
-     6,
+     8,
      62
     ],
     [
@@ -2290,20 +5234,20 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    7,
+    6,
     7
    ],
    "occ30": [
-    9,
+    8,
     30
    ],
    "occ90": [
-    21,
+    20,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 640,
    "rate_open": 640,
@@ -2312,8 +5256,8 @@
    "lead": 35,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      6,
@@ -2355,37 +5299,37 @@
     7
    ],
    "occ30": [
-    7,
+    6,
     30
    ],
    "occ90": [
-    25,
+    29,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 610,
-   "rate_open": 609,
-   "new7": 2,
-   "bookings": 1,
-   "lead": 9,
+   "rate_booked": 604,
+   "rate_open": 605,
+   "new7": 6,
+   "bookings": 3,
+   "lead": 41,
    "months": [
     [
-     2,
-     4
+     1,
+     3
     ],
     [
      5,
      31
     ],
     [
-     11,
+     13,
      28
     ],
     [
-     9,
+     11,
      31
     ],
     [
@@ -2420,33 +5364,33 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    15,
+    13,
     21
    ],
    "occ30": [
-    31,
+    29,
     90
    ],
    "occ90": [
-    56,
+    54,
     270
    ],
    "past30": [
-    6,
-    6
+    9,
+    9
    ],
-   "rate_booked": 396,
+   "rate_booked": 393,
    "rate_open": 443,
-   "new7": 4,
-   "bookings": 2,
-   "lead": 68,
+   "new7": 5,
+   "bookings": 3,
+   "lead": 27,
    "months": [
     [
-     12,
-     12
+     9,
+     9
     ],
     [
-     21,
+     22,
      93
     ],
     [
@@ -2481,11 +5425,11 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    7,
+    6,
     7
    ],
    "occ30": [
-    15,
+    14,
     30
    ],
    "occ90": [
@@ -2493,25 +5437,25 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 743,
    "rate_open": 743,
-   "new7": 0,
-   "bookings": 0,
-   "lead": null,
+   "new7": 3,
+   "bookings": 2,
+   "lead": 93,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      11,
      31
     ],
     [
-     15,
+     16,
      28
     ],
     [
@@ -2519,7 +5463,7 @@
      31
     ],
     [
-     18,
+     20,
      30
     ],
     [
@@ -2546,26 +5490,26 @@
     7
    ],
    "occ30": [
-    7,
+    6,
     30
    ],
    "occ90": [
-    32,
+    31,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 422,
-   "rate_open": 422,
+   "rate_booked": 415,
+   "rate_open": 416,
    "new7": 1,
    "bookings": 1,
    "lead": 6,
    "months": [
     [
-     2,
-     4
+     1,
+     3
     ],
     [
      5,
@@ -2603,20 +5547,20 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    4,
+    3,
     7
    ],
    "occ30": [
-    4,
+    3,
     30
    ],
    "occ90": [
-    12,
+    11,
     90
    ],
    "past30": [
-    1,
-    2
+    2,
+    3
    ],
    "rate_booked": 631,
    "rate_open": 631,
@@ -2625,8 +5569,8 @@
    "lead": 1,
    "months": [
     [
-     2,
-     4
+     1,
+     3
     ],
     [
      2,
@@ -2672,12 +5616,12 @@
     30
    ],
    "occ90": [
-    37,
+    36,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 369,
    "rate_open": 369,
@@ -2686,8 +5630,8 @@
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      31,
@@ -2699,7 +5643,7 @@
     ],
     [
      0,
-     27
+     28
     ],
     [
      0,
@@ -2733,12 +5677,12 @@
     30
    ],
    "occ90": [
-    31,
+    32,
     90
    ],
    "past30": [
     0,
-    2
+    3
    ],
    "rate_booked": 500,
    "rate_open": 500,
@@ -2748,7 +5692,7 @@
    "months": [
     [
      3,
-     4
+     3
     ],
     [
      12,
@@ -2790,16 +5734,16 @@
     7
    ],
    "occ30": [
-    13,
+    12,
     30
    ],
    "occ90": [
-    21,
+    20,
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 990,
    "rate_open": 990,
@@ -2808,8 +5752,8 @@
    "lead": null,
    "months": [
     [
-     4,
-     4
+     3,
+     3
     ],
     [
      9,
@@ -2855,7 +5799,7 @@
    "since": "2026-12-26",
    "allin": true,
    "occ7": [
-    19,
+    16,
     21
    ],
    "occ30": [
@@ -2863,25 +5807,25 @@
     90
    ],
    "occ90": [
-    66,
+    68,
     270
    ],
    "past30": [
-    6,
-    6
+    9,
+    9
    ],
-   "rate_booked": 427,
-   "rate_open": 438,
-   "new7": 14,
-   "bookings": 6,
-   "lead": 89,
+   "rate_booked": 458,
+   "rate_open": 470,
+   "new7": 18,
+   "bookings": 8,
+   "lead": 75,
    "months": [
     [
-     12,
-     12
+     9,
+     9
     ],
     [
-     30,
+     32,
      93
     ],
     [
@@ -2889,7 +5833,7 @@
      84
     ],
     [
-     15,
+     17,
      93
     ],
     [
@@ -2920,7 +5864,7 @@
     7
    ],
    "occ30": [
-    25,
+    26,
     30
    ],
    "occ90": [
@@ -2928,18 +5872,18 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
    "rate_booked": 484,
    "rate_open": 484,
-   "new7": 4,
-   "bookings": 3,
+   "new7": 5,
+   "bookings": 4,
    "lead": 1,
    "months": [
     [
      3,
-     4
+     3
     ],
     [
      25,
@@ -2989,18 +5933,18 @@
     90
    ],
    "past30": [
-    2,
-    2
+    3,
+    3
    ],
-   "rate_booked": 304,
-   "rate_open": 334,
-   "new7": 1,
-   "bookings": 1,
+   "rate_booked": 308,
+   "rate_open": 336,
+   "new7": 4,
+   "bookings": 3,
    "lead": 0,
    "months": [
     [
      3,
-     4
+     3
     ],
     [
      2,
@@ -3027,115 +5971,115 @@
  ],
  "groups": {
   "A": {
-   "units": 0,
-   "count": 0,
+   "units": 35,
+   "count": 18,
    "occ7": [
-    0,
-    0
+    188,
+    220
    ],
    "occ30": [
-    0,
-    0
+    547,
+    899
    ],
    "occ90": [
-    0,
-    0
+    946,
+    2848
    ],
    "past30": [
-    0,
-    0
+    812,
+    937
    ],
    "months": [
     [
-     0,
-     0
+     91,
+     96
     ],
     [
-     0,
-     0
+     489,
+     931
     ],
     [
-     0,
-     0
+     186,
+     894
     ],
     [
-     0,
-     0
+     190,
+     1023
     ],
     [
-     0,
-     0
+     235,
+     944
     ],
     [
-     0,
-     0
+     77,
+     871
     ]
    ],
-   "rate_booked": null,
-   "new7": 0
+   "rate_booked": 509,
+   "new7": 124
   },
   "B": {
-   "units": 0,
-   "count": 0,
+   "units": 15,
+   "count": 15,
    "occ7": [
-    0,
-    0
+    59,
+    84
    ],
    "occ30": [
-    0,
-    0
+    166,
+    389
    ],
    "occ90": [
-    0,
-    0
+    293,
+    1251
    ],
    "past30": [
-    0,
-    0
+    244,
+    418
    ],
    "months": [
     [
-     0,
-     0
+     28,
+     36
     ],
     [
-     0,
-     0
+     155,
+     413
     ],
     [
-     0,
-     0
+     54,
+     411
     ],
     [
-     0,
-     0
+     62,
+     433
     ],
     [
-     0,
-     0
+     50,
+     374
     ],
     [
-     0,
-     0
+     14,
+     432
     ]
    ],
-   "rate_booked": null,
-   "new7": 0
+   "rate_booked": 693,
+   "new7": 74
   },
   "C": {
-   "units": 7,
-   "count": 7,
+   "units": 20,
+   "count": 20,
    "occ7": [
-    44,
-    49
+    122,
+    140
    ],
    "occ30": [
-    112,
-    210
+    337,
+    600
    ],
    "occ90": [
-    243,
-    630
+    634,
+    1774
    ],
    "past30": [
     0,
@@ -3143,47 +6087,47 @@
    ],
    "months": [
     [
-     26,
-     28
+     57,
+     60
     ],
     [
-     99,
-     217
+     306,
+     620
     ],
     [
-     63,
-     196
+     140,
+     560
     ],
     [
-     59,
-     217
+     136,
+     591
     ],
     [
-     12,
-     210
+     31,
+     571
     ],
     [
-     9,
-     217
+     24,
+     620
     ]
    ],
-   "rate_booked": 307,
+   "rate_booked": 350,
    "new7": null
   },
   "D": {
-   "units": 44,
-   "count": 18,
+   "units": 49,
+   "count": 19,
    "occ7": [
-    253,
-    308
+    272,
+    343
    ],
    "occ30": [
-    662,
-    1320
+    738,
+    1470
    ],
    "occ90": [
-    1133,
-    3715
+    1233,
+    4157
    ],
    "past30": [
     0,
@@ -3191,46 +6135,46 @@
    ],
    "months": [
     [
-     153,
-     176
+     128,
+     147
     ],
     [
-     546,
-     1364
+     651,
+     1519
     ],
     [
-     219,
-     1203
+     221,
+     1343
     ],
     [
-     234,
-     1098
+     242,
+     1256
     ],
     [
      165,
-     915
+     1065
     ],
     [
-     72,
-     1023
+     70,
+     1178
     ]
    ],
-   "rate_booked": 541,
+   "rate_booked": 570,
    "new7": null
   },
   "E": {
    "units": 35,
    "count": 22,
    "occ7": [
-    169,
+    157,
     245
    ],
    "occ30": [
-    419,
+    405,
     1050
    ],
    "occ90": [
-    778,
+    772,
     3102
    ],
    "past30": [
@@ -3239,31 +6183,31 @@
    ],
    "months": [
     [
-     110,
-     140
+     84,
+     105
     ],
     [
-     340,
+     345,
      1076
     ],
     [
-     169,
+     172,
      941
     ],
     [
-     185,
-     1081
+     189,
+     1082
     ],
     [
-     223,
+     225,
      945
     ],
     [
-     125,
+     127,
      954
     ]
    ],
-   "rate_booked": 539,
+   "rate_booked": 542,
    "new7": null
   }
  }
